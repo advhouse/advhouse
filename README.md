@@ -6,6 +6,13 @@
 
 This profile is the public GitHub entry point for the project while the repository structure, materials, and collaboration flow are being assembled.
 
+## Start here
+
+- Website: https://advhouse.com.ru/
+- Main GitHub hub: https://github.com/advhouse/dom-reklamy
+- Open issues: https://github.com/advhouse/dom-reklamy/issues
+- Partnership discussion: https://github.com/advhouse/dom-reklamy/discussions/8
+
 ## Current focus
 
 - GitHub structure and repository setup
@@ -13,11 +20,6 @@ This profile is the public GitHub entry point for the project while the reposito
 - Partnership entry paths
 - Website and showcase alignment
 - Safe workflows through SSH, API, and 1Password
-
-## Start here
-
-- Website: https://advhouse.com.ru/
-- Main GitHub hub: https://github.com/advhouse/dom-reklamy
 
 ## How partners can support
 
